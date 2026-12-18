@@ -1,5 +1,19 @@
 <a id="top"></a>
 
+## 1.0.2.1
+
+Install Android build 177 over your existing app. A dashboard already running firmware 1.0.2.0 can use it immediately. While connected, **Check current status** uses the open connection. You can also export diagnostics during a ride.
+
+If the dashboard is still starting, allow up to 30 seconds. If the message persists, tap **Check current status** once the dashboard is ready. When a setting or photo has an unknown save result, check the current setting or photo slot before sending it again.
+
+## 1.0.2.0
+
+Install the new app over your existing copy. If the dashboard is already paired in Android, start with **Device → Check current status**. If pairing succeeded but that check still fails, restart Bluetooth once under **Settings → Connections** on the dashboard, then tap **Reconnect and check** in the app. Check the last confirmed step under **Device connection / app theme**. If the secure socket still fails, export diagnostics and include the time of the attempt and the Bluetooth status code on the dashboard.
+
+If Android reports an incorrect PIN, follow the selected-phone re-pair steps below. Use the entry for your phone. The app waits for an existing pairing during automatic reconnect. Opening connection recovery lets you approve a new pairing. Background retries pause after three failures until the phone receives a connection event or you reopen the app.
+
+The firmware keeps the parked welcome-light intervals at three and five seconds. Uploading a background photo during an established riding connection uses that same connection. An interrupted transfer with an unconfirmed result requires checking the photo slot before sending it again.
+
 ## 1.0.1.2
 
 Install NewDoe 1.0.1.2 (Android build 175) over your current app. It connects directly to the selected dashboard. If you previously selected another client in 1.0.1.1, opening the updated app restores normal connection behavior and keeps your saved device and settings. Firmware remains 1.0.1.0.
