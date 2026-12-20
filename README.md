@@ -1,13 +1,12 @@
 <!-- NOODOE_LATEST_DOWNLOADS_BEGIN -->
-# NewDoe 1.0.2.1 test build
+# NewDoe 1.0.3.0
 
-Build 177 improves Bluetooth reconnection and lets you check status over an open connection. Install the APK over your existing app. It includes firmware 1.0.2.0. Software tests are complete. Vehicle testing is still pending.
+Install Android build 180 over your current app and keep the existing Bluetooth pairing. Turn the key on and tap **Check current status**. If an older version appears, use **Update** to install the included 1.0.3.0 firmware. This release limits reconnect attempts and welcome lights while parked. Testing so far is software-only. The standby current has not been measured.
 
-- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.2.1/NewDoe-1.0.2.1.apk)
-- [Expert installer ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.2.1/NewDoe-CFW-1.0.2.0.zip)
-- [All language variants](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.2.1/NewDoe-CFW-1.0.2.0-language-variants.zip)
-- [Illustrated manual](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.2.1/NewDoe-Illustrated-Manual-1.0.2.1.zip)
-
+- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.3.0/NewDoe-1.0.3.0.apk)
+- [Expert installer ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.3.0/NewDoe-CFW-1.0.3.0.zip)
+- [All language variants](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.3.0/NewDoe-CFW-1.0.3.0-language-variants.zip)
+- [Illustrated manual](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.3.0/NewDoe-Illustrated-Manual-1.0.3.0.zip)
 
 <!-- NOODOE_LATEST_DOWNLOADS_END -->
 
@@ -25,7 +24,7 @@ There's more inside Noodoe than I expected: an STM32, a graphics controller, a d
 
 Want to actually use it? Start with the [user manual](Projects/Manuals/User/README.en.md), or the [installation and recovery manual](Projects/Manuals/Installation/README.en.md).
 
-**Latest release:** [download the Android APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.2.1.apk) · [download the matching installation ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.2.0.zip) · [release notes](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest).
+**Latest release:** [download the Android APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.3.0.apk) · [download the matching installation ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.3.0.zip) · [release notes](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest).
 
 ## From my research notebook
 

@@ -1,5 +1,26 @@
 <a id="top"></a>
 
+## 1.0.3.0 · Parking power and connection
+
+Install Android build 180 over your current app. Keep the pairing and app data. Turn the key on and tap **Check current status**. If the installed and required versions differ, use **Update** to install the matching 1.0.3.0 firmware included in the app. If you already updated with another phone, check the status again.
+
+**A status check can work while automatic connection is paused.** The dashboard can reply while it still runs an older image or is waiting for startup confirmation. Follow the confirmation steps on the dashboard. You can still download device records and update. A confirmed match for the selected dashboard clears the version warning.
+
+After three failed automatic opens, the phone waits for a new connection event. It ignores repeated signals for 15 seconds, then 30 seconds, then up to 60 seconds. Expiry alone never triggers another attempt. You can tap **Check current status** immediately.
+
+### If the phone disconnects during installation
+
+| Regular update | First installation only |
+| --- | --- |
+| ![Five minutes until parking after a disconnect](images/guide-1.0.3.0/park-disconnected.png) | ![Three minutes until stock recovery. Press a button to postpone.](images/guide-1.0.3.0/warning-3-min.png) |
+
+- During a regular update, the five-minute idle period starts at key-off or the last real transfer or verification progress, whichever came later. The dashboard cancels a stalled transfer when safe and returns to the parking sequence. A temporary resource transfer can expire earlier, after 60 seconds. Reconnect, check status, and resume the same installation.
+- **First installation only.** If the initial installer or its temporary font preparation step stops making progress with the key off for five minutes, a three-minute warning appears. Release the buttons and press a button again during the warning to postpone the return. Resuming the transfer also dismisses the warning. At zero, the dashboard checks the original image and storage state before requesting a return to stock with saved data preserved.
+- The timer cannot cancel an active write or discard an unresolved boot record. If you see **CHECK INSTALLATION**, keep power stable, turn the key on, and check the status in the app. Follow the recovery screen.
+- Maintain stable power throughout installation. A power cut during the first transition from older installation code to the new boot layout can still require recovery outside the app.
+
+## Earlier builds
+
 ## 1.0.2.1
 
 Install Android build 177 over your existing app. A dashboard already running firmware 1.0.2.0 can use it immediately. While connected, **Check current status** uses the open connection. You can also export diagnostics during a ride.
@@ -1075,6 +1096,16 @@ After key-off, **Ride Summary** appears before the existing background and sleep
 Open **Settings → System → Power sequence → Long parking power off** and choose **Off / 2 days / 3 days / 7 days**. Two days is the default; an earlier user selection remains after updates.
 
 After the chosen time shuts the unit down, phone-approach reconnection and welcome lights also stop. Turning the key on starts it from the startup screen again. Check this setting before extended parking. If the battery is already discharged or its voltage has dropped sharply, have the battery and vehicle checked first.
+
+### Check parking activity
+
+By default, display standby lasts 60 minutes, Bluetooth-only standby lasts another 60 minutes, and deep sleep follows. The long parking timer starts at key-off. A sustained protection input can request shutdown when storage is safe even if the long parking timer is off. The input does not report a battery voltage.
+
+The dashboard counts up to three automatic welcome lights during each parking session. Only lights that actually turn on count. When the third one ends, the dashboard stops seeking the phone. Existing connections and connections initiated by the phone still work during Bluetooth standby. A manual welcome light test does not use the allowance.
+
+To collect records, turn the key on and connect the phone. Choose **Need help? · recovery and diagnostics → Show detailed diagnostic / recovery tools → Download device diagnostic records**. Wait for the download to finish, then use **Share diagnostics** to save the ZIP. You can do this from the regular firmware without a full NOR backup.
+
+Open `parking-summary.txt` for requested sleep stages, actual MCU STOP counts and accumulated time, connection attempts, and welcome light activity. Some intervals may have no surviving record. These logs do not measure current. Include the time you turned the key off and whether the phone was nearby if you are comparing two parking sessions.
 
 ### Choose NewDoe or stock photos
 
