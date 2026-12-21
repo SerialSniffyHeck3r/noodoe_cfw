@@ -1,6 +1,6 @@
 # Key OFF, long parking and battery
 
-**APK 1.0.3.0 (180) / CFW 1.0.3.0 · 2026-12-21**
+**APK 1.0.4.0 (181) / CFW 1.0.4.0 · 2026-12-21**
 
 **[Open the illustrated instructions](../Guide.en.md#parking)**
 

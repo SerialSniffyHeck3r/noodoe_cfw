@@ -1,8 +1,12 @@
 <a id="top"></a>
 
-## 1.0.3.0 · Parking power and connection
+## 1.0.4.0 · Riding display
 
-Install Android build 180 over your current app. Keep the pairing and app data. Turn the key on and tap **Check current status**. If the installed and required versions differ, use **Update** to install the matching 1.0.3.0 firmware included in the app. If you already updated with another phone, check the status again.
+Install Android build 181 over your current app. Keep the existing pairing and app data. With the motorcycle parked and power stable, turn the key on and tap **Check current status**. Use **Update** to install the included 1.0.4.0 firmware. Follow the prompts on the dashboard and check the version again after startup.
+
+The dashboard does less work when the speed changes and when several items on a page update together. You can keep your current display settings. The layout, digits, units and 30 Hz refresh target are unchanged.
+
+### Parking and connection
 
 **A status check can work while automatic connection is paused.** The dashboard can reply while it still runs an older image or is waiting for startup confirmation. Follow the confirmation steps on the dashboard. You can still download device records and update. A confirmed match for the selected dashboard clears the version warning.
 
