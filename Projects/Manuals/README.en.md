@@ -1,6 +1,6 @@
 # NewDoe illustrated user guide
 
-**APK 1.0.4.0 (181) / CFW 1.0.4.0 · 2026-12-21**
+**APK 1.0.4.1 (182) / CFW 1.0.4.0 · 2026-12-21**
 
 [한국어](README.md) · [Downloads / 다운로드](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest)
 
@@ -13,6 +13,7 @@ Use the screen examples to follow each step on your phone and Noodoe.
 | What you need | Guide |
 |---|---|
 | Compatible devices | [Open](Guide.en.md#compatibility) |
+| Stock 5.02 or unsupported version | [Open](Guide.en.md#stock-check) |
 | Buttons and the ignition key | [Open](Guide.en.md#basics) |
 | Downloads and preparation | [Open](Guide.en.md#prepare) |
 | First installation, screen by screen | [Open](Guide.en.md#first-install) |

@@ -1,8 +1,12 @@
 <a id="top"></a>
 
-## 1.0.4.0 · Riding display
+## NewDoe 1.0.4.1 · Check before installing
 
-Install Android build 181 over your current app. Keep the existing pairing and app data. With the motorcycle parked and power stable, turn the key on and tap **Check current status**. Use **Update** to install the included 1.0.4.0 firmware. Follow the prompts on the dashboard and check the version again after startup.
+Install Android build 182 over the existing app. Keep the pairing and app data. If the dash already runs NewDoe 1.0.4.0, you are done. The firmware is unchanged.
+
+On a stock dash, select the paired device and tap **Check current status**. The app reads the running firmware, bootloader and resources separately. If it asks for a stock update, [follow the steps for stock firmware](#stock-check). Check again after the dashboard finishes starting up. You can stop at stock or choose to install NewDoe separately.
+
+### Dashboard firmware 1.0.4.0
 
 The dashboard does less work when the speed changes and when several items on a page update together. You can keep your current display settings. The layout, digits, units and 30 Hz refresh target are unchanged.
 
@@ -559,13 +563,25 @@ You need an Android phone and your vehicle's buttons. Normal installation does n
 
 | Item | Supported |
 |---|---|
-| Phone | Android 6.0 or later. There is no iPhone app. |
+| Phone | Android 7.0 or later. There is no iPhone app. |
 | Noodoe unit | F4-family KYMCO Noodoe. Other vehicle models besides the AK550 can use the app's device check. |
 | First installation from stock | Stock firmware **5.14 or 5.16** |
 | Already running CFW | Follow [Updating NewDoe](#update). |
 | Device menu languages | Nine choices on B units; English, Japanese and Simplified/Traditional Chinese choices on A units |
 
 You do not need to open the unit to identify it. Tap **Check current device** in the app. If it reports an unsupported device, save the message and [ask for help](#report). Returning to stock installs **stock 5.16**.
+
+<a id="stock-check"></a>
+### If you see “Stock firmware update required”
+
+<img src="images/guide-1.0.4.1/stock-en.png" alt="NewDoe shows firmware 5.02, bootloader 0.15 and resources 5.14 separately" width="300">
+
+In this example, **5.02** is the software running on the dashboard. **5.14** is the resource pack. Leave bootloader **0.15** in place. This screen is read-only. NewDoe does not send a stock update to a 5.02 dash.
+
+1. Park, keep power stable and switch the ignition on. Tap **How to update in Noodoe**. Open the official KYMCO Noodoe app and connect to the same scooter.
+2. Check the scooter information page. Use 5.16 only if KYMCO offers it for this vehicle. Keep Bluetooth connected during transfer and follow the dashboard prompts. Wait for installation and startup to finish. See the [KYMCO instructions, page 24](https://www.kymco.es/storage/app/media/noodoe/manualusuario-noodoe-24681.pdf#page=24).
+3. Close the official app. In NewDoe tap **Check again** for the same scooter. Stock 5.14 and 5.16 continue to the usual hardware, resource and package checks. Checking a version never starts the installation.
+4. If there is no offer, the version still reads 5.02 or the app says **Stock version not supported**, stop here. Use **Save and share diagnostics** and [ask for help](#report). Keep the pairing. Do not try a ZIP from another scooter.
 
 <a id="basics"></a>
 ## 2. Buttons and the ignition key
@@ -624,6 +640,8 @@ The optional guide starts only from stock firmware. Existing CFW uses the normal
 
 <a id="first-install"></a>
 ## 4. First installation from stock
+
+First [check the running firmware](#stock-check). Continue only when NewDoe confirms the selected dash is compatible.
 
 ### ① Select your Noodoe on the phone
 
@@ -866,6 +884,7 @@ If re-pairing has already restored your connection, use that connection to updat
 
 | Screen or message | What to do |
 |---|---|
+| **Stock firmware update required** or **Stock version not supported** | Follow the [stock checks](#stock-check) before continuing. |
 | **NOODOE INSTALLER** | Wait for Bootstrap or the next screen. Do not confirm CFW UPDATE yet. |
 | **100% / Verifying and saving** | Keep power connected and wait for saving. See [the remaining stages](#language). |
 | **CFW UPDATE** | Tap the phone button confirming that this screen is visible. |

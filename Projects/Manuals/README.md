@@ -1,6 +1,6 @@
 # NewDoe 그림 사용 설명서
 
-**APK 1.0.4.0 (181) / CFW 1.0.4.0 · 2026-12-21**
+**APK 1.0.4.1 (182) / CFW 1.0.4.0 · 2026-12-21**
 
 [English](README.en.md) · [Downloads / 다운로드](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest)
 
@@ -13,6 +13,7 @@
 | 하고 싶은 일 | 안내 |
 |---|---|
 | 내 누도에 설치할 수 있나요? | [보기](Guide.md#compatibility) |
+| 순정 5.02이거나 지원하지 않는다고 떠요 | [보기](Guide.md#stock-check) |
 | 버튼과 키 ON/OFF | [보기](Guide.md#basics) |
 | 파일 받기와 준비 | [보기](Guide.md#prepare) |
 | 처음 설치, 화면 보며 따라하기 | [보기](Guide.md#first-install) |

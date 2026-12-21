@@ -1,6 +1,8 @@
 # Compatible devices and limits
 
-**NewDoe 0.11.16 · 2026-10-20**
+**APK 1.0.4.1 (182) / CFW 1.0.4.0**
+
+For stock 5.02, [check the running firmware and follow the official update steps](../Guide.en.md#stock-check). Save diagnostics if the official app has no update for this vehicle.
 
 **[Open the illustrated instructions](../Guide.en.md#compatibility)**
 
