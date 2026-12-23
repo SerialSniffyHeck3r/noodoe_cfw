@@ -1,8 +1,10 @@
 <a id="top"></a>
 
-## NewDoe 1.0.4.1 · Check before installing
+## NewDoe 1.0.4.2 · Keep your dashboard language
 
-Install Android build 182 over the existing app. Keep the pairing and app data. If the dash already runs NewDoe 1.0.4.0, you are done. The firmware is unchanged.
+Install Android build 183 over the existing app. Keep the pairing and app data. If the dash already runs NewDoe 1.0.4.0, you are done. The firmware is unchanged.
+
+The app now keeps your display choice when updating the same language package. If an earlier update switched the menus back, [choose English or the installed language](#display-language) once while parked. You can do this without reinstalling the firmware.
 
 On a stock dash, select the paired device and tap **Check current status**. The app reads the running firmware, bootloader and resources separately. If it asks for a stock update, [follow the steps for stock firmware](#stock-check). Check again after the dashboard finishes starting up. You can stop at stock or choose to install NewDoe separately.
 
@@ -737,7 +739,7 @@ The app prepares your selected system language and any required fonts. Wait for 
 
 1. Install the latest `NewDoe-0.15.5.apk` (hotfix1, build 151) over your existing app. Keep its data and pairing.
 2. You can select **Check current device** while riding sync is enabled. The app closes that connection and switches to a status-check connection. This check does not install firmware.
-3. If needed, choose **Language settings → Install another language**, then tap **Update**. Read each of the five warnings for at least three seconds and confirm it. Installation starts only after the final confirmation; cancelling a warning leaves an ongoing riding connection intact. After the final confirmation, the app automatically ends riding sync and switches to the installer. No separate stop action is required.
+3. If needed, choose **Language settings → Firmware language**, then tap **Update**. Read each of the five warnings for at least three seconds and confirm it. Installation starts only after the final confirmation; cancelling a warning leaves an ongoing riding connection intact. After the final confirmation, the app automatically ends riding sync and switches to the installer. No separate stop action is required.
 4. Keep power connected and let transfer, verification and restart finish.
 5. Confirm the device's **CFW UPDATE** screen in the app. If additional fonts are being prepared, wait until the final installation completes.
 
@@ -765,27 +767,35 @@ Settings, trips, maintenance records and photos are retained. **Do not disconnec
 <a id="language"></a>
 ## 6. Choose or change the system language
 
-**Choose the language in the app before installing.** Install English only, or English plus one selected language. Required files are included in the APK.
+For a language already on your dashboard, [change the display setting](#display-language). To add a different language, choose the firmware language before installation. The APK includes English and the supported language packages.
 
-### First selection or a different language
+### Install another language or set up a new dashboard
 
-1. Park the vehicle and tap **Check current device**. The app identifies the actual A/B resources.
-2. Choose **Language settings → Install another language**. Only languages for that resource profile are offered.
+1. Park the vehicle and tap **Check current status**. The app identifies the dashboard’s original A or B resources.
+2. Choose **Language settings → Firmware language**. Only languages for that resource profile are offered.
 3. Tap **Install / Update** and acknowledge the safety instructions.
 4. Let transfer, verification, restart and **CFW UPDATE** confirmation finish. If additional fonts are being prepared, wait for the app to report completion.
 5. Check the device menu. The app shows **installed language** and **display language** separately.
 
-**Changing language normally does not require returning to stock.** The app updates firmware and its matching base resources together. Healthy additional fonts are reused without another transfer.
+A new language package includes the matching firmware and base resources. Healthy supplemental fonts can be reused. You can keep NewDoe installed throughout.
 
 | Japanese menus on an A unit | Korean menus on a B unit |
 |---|---|
 | <img src="images/guide-0.14.0/a-japanese.png" alt="Japanese main menu on A resources" width="300"> | <img src="images/guide-0.14.0/b-korean.png" alt="Korean main menu on B resources" width="300"> |
 
+<a id="display-language"></a>
 ### Switch between English and the installed language
 
-Open **Language settings** in the app to see the app language, installed menu language, actual display language, English selection, text rendering and supplemental font status. To install another language, choose it under **System language** and confirm. After the device check finishes, use **Continue installation / Check language** to update Product and its matching base resources. Changing only the app language does not change the device menu.
+1. Park with the ignition on. Wait for NewDoe to connect and read the dashboard settings.
+2. Open **Language settings → Device language**. With the Greek package, for example, you can select **Ελληνικά** or **English**. The app language is independent.
+3. Wait for the save confirmation. If the current and selected languages differ, confirm the restart on the dashboard while parked. If a warning is open, clear it first. After the restart, check the menu language.
+4. If the app cannot confirm the save, reconnect and read the setting again before retrying. You do not need to erase pairing or reinstall the same firmware.
 
-<img src="images/guide-0.15.0/language-settings-en.png" alt="App and device language settings with text rendering controls" width="280">
+| Open Device language | Select a language |
+|---|---|
+| <img src="images/guide-1.0.4.2/language-display-en.png" alt="Device language and Firmware language are separate settings" width="280"> | <img src="images/guide-1.0.4.2/language-installed-en.png" alt="Choose Ελληνικά or English on a dashboard with the Greek package" width="280"> |
+
+**English-only firmware** offers one language. To add another, use **Firmware language** and finish the update. If a previous update already changed your choice, select it once in **Device language**. Future updates with the same package will keep that choice.
 
 On Noodoe, open **Settings → System → Language**. **Firmware** shows the installed language; **Language** chooses the display language. Select English or the installed language, save and restart while parked. An English-only Product offers only English.
 
@@ -840,7 +850,7 @@ Lost connections, timeouts and damaged storage are distinct from insufficient sp
 | **Render on phone** | Uses the phone fonts and colour emoji. |
 | **Use device fonts** | Uses the device only when it can display the entire field. If any character is unsupported, the whole title or body is rendered on the phone. |
 
-If menus remain English, check **installed language → English only → restart confirmation → font status and fallback reason in the app**.
+If menus remain in English, check the installed package, **Device language**, and the restart prompt. If the app reports missing fonts, follow the font recovery instructions before retrying.
 
 <a id="expert"></a>
 ## Expert settings and interrupted installations

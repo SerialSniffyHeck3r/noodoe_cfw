@@ -1,6 +1,6 @@
 # NewDoe illustrated user guide
 
-**APK 1.0.4.1 (182) / CFW 1.0.4.0 · 2026-12-21**
+**APK 1.0.4.2 (183) / CFW 1.0.4.0 · 2026-12-24**
 
 [한국어](README.md) · [Downloads / 다운로드](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest)
 

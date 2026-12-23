@@ -1,14 +1,16 @@
 <!-- NOODOE_LATEST_DOWNLOADS_BEGIN -->
-# NewDoe 1.0.4.1
+# NewDoe 1.0.4.2
 
-Android 빌드 182를 기존 앱 위에 설치하세요. 페어링과 앱 데이터는 유지하세요. 계기판이 이미 NewDoe 1.0.4.0이면 앱만 업데이트하면 됩니다. 두 펌웨어 ZIP은 그대로입니다.
+Android 빌드 183을 기존 앱 위에 설치하세요. 데이터와 페어링은 유지하세요. 계기판이 이미 NewDoe 1.0.4.0이면 앱만 업데이트하면 됩니다.
 
-**순정에서 시작한다면** 계기판을 선택하고 **현재 상태 확인**을 누르세요. 이 단계는 버전만 읽습니다. 순정 5.02라면 [공식 KYMCO Noodoe 앱에서 업데이트 제공 여부를 확인](Projects/Manuals/Guide.md#stock-check)하세요. 순정 5.14와 5.16은 기존 설치 검사를 계속합니다.
+**계기판 언어**는 같은 언어 구성으로 업데이트해도 유지됩니다. 이전 업데이트로 언어가 바뀌었다면 정차 후 연결하고 [언어 설정 → 기기 언어](Projects/Manuals/Guide.md#display-language)를 여세요. 영어 또는 설치된 언어를 선택한 뒤 계기판에서 재시작을 확인하세요.
 
-- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-1.0.4.1.apk)
-- [수동 설치 ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-CFW-1.0.4.0.zip)
-- [전체 언어별 설치 파일](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-CFW-1.0.4.0-language-variants.zip)
-- [그림 설명서](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-Illustrated-Manual-1.0.4.1.zip)
+[순정에서 처음 설치할 때 호환성 확인하기](Projects/Manuals/Guide.md#stock-check)
+
+- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-1.0.4.2.apk)
+- [수동 설치 ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-CFW-1.0.4.0.zip)
+- [전체 언어별 설치 파일](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-CFW-1.0.4.0-language-variants.zip)
+- [그림 설명서](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-Illustrated-Manual-1.0.4.2.zip)
 
 <!-- NOODOE_LATEST_DOWNLOADS_END -->
 
@@ -53,7 +55,7 @@ Noodoe는 생각보다 알찬 하드웨어 구성을 갖고 있다! STM32, 그�
 | 버튼·차량 데이터 | [차량 인터페이스](Projects/documentations/vehicle-interface.ko.md) |
 | 계기판↔누도 UART 프레임 | [계기판 UART](Projects/documentations/vehicle-uart.ko.md) |
 
-[English](README.md) · [최신 APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.4.1.apk) · [설치 ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.4.0.zip) · [릴리스 설명](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest)
+[English](README.md) · [최신 APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.4.2.apk) · [설치 ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.4.0.zip) · [릴리스 설명](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest)
 
 소스코드는 별도의 비공개 저장소에서 관리합니다. 이 공개 저장소에는 연구 기록·사용 설명서·캡처·배포 파일을 유지합니다.
 

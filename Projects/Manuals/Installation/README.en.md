@@ -1,6 +1,6 @@
 # NewDoe — Install and recover
 
-**APK 1.0.4.1 (182) / CFW 1.0.4.0**
+**APK 1.0.4.2 (183) / CFW 1.0.4.0**
 
 For stock 5.02, [check the running firmware and follow the official update steps](../Guide.en.md#stock-check). Save diagnostics if the official app has no update for this vehicle.
 

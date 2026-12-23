@@ -1,14 +1,16 @@
 <!-- NOODOE_LATEST_DOWNLOADS_BEGIN -->
-# NewDoe 1.0.4.1
+# NewDoe 1.0.4.2
 
-Install Android build 182 over your current app. Keep the pairing and app data. If your dash already runs NewDoe 1.0.4.0, it needs no update. Both firmware ZIPs are unchanged.
+Install Android build 183 over your current app and keep your data and pairing. If the dashboard already runs NewDoe 1.0.4.0, only the app needs updating.
 
-**Starting from stock?** Select your dashboard and tap **Check current status**. On stock 5.02, [check for an official update](Projects/Manuals/Guide.en.md#stock-check) in the KYMCO Noodoe app. NewDoe reads the versions and does not write to the dash during this check. Stock 5.14 and 5.16 continue to the existing installation checks.
+**Dashboard language** stays as selected when updating the same language package. If a previous update changed it, connect while parked and open [Language settings → Device language](Projects/Manuals/Guide.en.md#display-language). Choose English or the installed language and confirm the restart on the dash.
 
-- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-1.0.4.1.apk)
-- [Expert installer ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-CFW-1.0.4.0.zip)
-- [All language variants](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-CFW-1.0.4.0-language-variants.zip)
-- [Illustrated manual](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.1/NewDoe-Illustrated-Manual-1.0.4.1.zip)
+[Installing from stock? Check compatibility first.](Projects/Manuals/Guide.en.md#stock-check)
+
+- [APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-1.0.4.2.apk)
+- [Expert installer ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-CFW-1.0.4.0.zip)
+- [All language variants](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-CFW-1.0.4.0-language-variants.zip)
+- [Illustrated manual](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/download/cfw-v1.0.4.2/NewDoe-Illustrated-Manual-1.0.4.2.zip)
 
 <!-- NOODOE_LATEST_DOWNLOADS_END -->
 
@@ -26,7 +28,7 @@ There's more inside Noodoe than I expected: an STM32, a graphics controller, a d
 
 Want to actually use it? Start with the [user manual](Projects/Manuals/User/README.en.md), or the [installation and recovery manual](Projects/Manuals/Installation/README.en.md).
 
-**Latest release:** [download the Android APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.4.1.apk) · [download the matching installation ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.4.0.zip) · [release notes](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest).
+**Latest release:** [download the Android APK](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-1.0.4.2.apk) · [download the matching installation ZIP](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest/download/NewDoe-CFW-1.0.4.0.zip) · [release notes](https://github.com/SerialSniffyHeck3r/noodoe_cfw/releases/latest).
 
 ## From my research notebook
 
